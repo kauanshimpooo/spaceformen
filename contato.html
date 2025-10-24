@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato- Barbearia Space For Men</title>
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="contato.css">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+    
+
+</head>
+
+<body>
+    <header>
+        <div class="caixa">
+            <h1><img src="./img/logo.png" alt="Logo Da Barbearia"></h1>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html"> Home</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+
+                </ul>
+
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <form action="">
+            <div>
+                <label for="nomeSobrenome">Nome E Sobrenome</label>
+                <input type="text" id="nomeSobrenome" class="input-padrao" required placeholder="Ex: Mateus Kauan">
+
+                <label for="email">E- Mail</label>
+                <input type="email" id="email" class="input-padrao" required placeholder="seuemail@dominio.com">
+
+                <label for="telefone">Telefone</label>
+                <input type="tel" id="telefone" class="input-padrao" required placeholder="(00)00000-0000">
+
+                <label for="mensagem">Mensagem</label>
+                <textarea name="" id="mensagem" cols="68" rows="10" class="input-padrao"></textarea>
+
+            </div>
+
+            <fieldset>
+
+
+                <legend>Como Prefere O Nosso Contato?</legend>
+                <label for="radio-email"><input type="radio" name="Contato" id="radio-email">E-Mail</label>
+
+
+                <label for="radio-telefone"><input type="radio" name="Contato" id="radio-telefone">Telefone</label>
+
+
+                <label for="radio-whatsapp"><input type="radio" name="Contato" id="radio-whatsapp" checked>WhatsApp</label>
+
+
+            </fieldset>
+            <legend>Qual Horário Prefere Ser Atendido?</legend>
+
+            <select name="" id="">
+
+                <option value="">Manhã</option>
+                <option value="">Tarde</option>
+                <option value="">Noite</option>
+            </select>
+
+            <label for="checkbox"><input type="checkbox" name="" id="checkbox">Gostaria De Receber Nossas Novidades Por
+                E-mail?</label>
+
+
+            <input type="submit" value="Enviar" class="enviar">
+
+        </form>
+
+        <table>
+            <thead>
+            <tr>
+            <th>Dia</th>
+            <th>Horário</th>
+            </tr>
+
+            </thead>
+
+            <tbody>
+
+            
+            <tr>
+                <td>Segunda-Feira</td>
+                <td>8h ~ 20h</td>
+
+            </tr>
+
+            <tr>
+                <td>Quarta-Feira</td>
+                <td>8h ~ 20h</td>
+
+
+            </tr>
+
+            <tr>
+
+                <td>Sexta-Feira</td>
+                <td>8h ~ 20h</td>
+
+
+            </tr>
+            </tbody>
+
+
+
+            
+
+        
+
+
+        </table>
+
+    </main>
+
+    <footer> <img src="./img/logo-branco.png" alt="Logo Branco">
+        <p class="copy">&copy;Copyright Barbearia Space For Men</p>
+    </footer>
+
+</body>
+
+
+</html>
